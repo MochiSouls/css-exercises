@@ -1,3 +1,9 @@
+*{
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
 body {
   font-family: 'Courier New', Courier, monospace;
 }
@@ -7,9 +13,35 @@ img {
   height: 100px;
 }
 
+
+.items-container,.inner-container, .text-container{
+  display: flex;
+}
+
+ .items-container{
+  flex-direction: column;
+  justify-content: center;
+  gap: 32px;
+}
+
+.inner-container{
+  flex-direction: row;
+  justify-content: space-around;
+  gap: 52px;
+  text-align: center;
+}
+
+
+
 .title {
+  display: flex;
+  justify-content: center;
   font-size: 36px;
   font-weight: 900;
+}
+
+.text{
+  width: 200px;
 }
 
 /* do not edit this footer */
